@@ -157,6 +157,7 @@ Satellite images acquired on different dates can be used to observe geographic c
 The following example illustrates the potential of temporal comparison using two reference images of the same area:
 
 - `terras_do_vale_em_2015_e 2025.png`
+![Comparison of the Paraíba Valley in 2015 and 2025](imagens/terras_do_vale_em_2015_e%202025.png)
 
 A side-by-side comparison highlights the expansion of a gated community in the Paraíba Valley, São Paulo, Brazil, over a ten-year period.
 
