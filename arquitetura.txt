@@ -1,0 +1,94 @@
+Arquitetura oficial do projeto
+
+satelite.py                  ← GUI + Controller
+
+satelite_auth.py             ← Login OAuth
+
+satelite_config.py           ← Configurações
+
+satelite_pesquisa.py         ← Consulta STAC
+
+satelite_download.py         ← Download SAFE
+
+satelite_preview.py          ← Preview Tkinter
+
+satelite_processamento.py    ← Abrir SAFE, bandas, recortes, NDVI, NDWI...
+
+satelite_export.py           ← PNG, GeoTIFF, KMZ
+
+satelite_ia.py               ← IA
+
+satelite_utils.py            ← Funções auxiliares
+
+##################################################################################
+
+Dentro do satelite_processamento.py
+
+Vamos reservar as funções desde já:
+
+P001 abrir SAFE
+
+P002 localizar bandas
+
+P003 abrir banda
+
+P004 gerar TCI
+
+P005 recortar área
+
+P006 salvar GeoTIFF
+
+P007 calcular NDVI
+
+P008 calcular NDWI
+
+P009 calcular NBR
+
+P010 calcular SAVI
+
+P011 reamostrar
+
+P012 mosaico
+
+P013 histograma
+
+P014 estatísticas
+
+##################################################################################
+
+Estrutura das pastas:
+
+satelite/
+
+├── satelite.py
+
+├── satelite_auth.py
+
+├── satelite_config.py
+
+├── satelite_pesquisa.py
+
+├── satelite_download.py
+
+├── satelite_preview.py
+
+├── satelite_processamento.py
+
+├── satelite_export.py
+
+├── satelite_ia.py
+
+├── satelite_utils.py
+
+├── imagens/
+│   ├── *.SAFE
+│   ├── *.zip
+│   └── temporarios/
+
+├── exportacoes/
+│   ├── png/
+│   ├── geotiff/
+│   └── kmz/
+
+└── cache/
+

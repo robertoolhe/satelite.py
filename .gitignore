@@ -1,0 +1,30 @@
+
+# Ambiente virtual
+venv/
+
+# Testes
+testes/
+
+# Credenciais e tokens
+tokens/
+inpe/
+sat_login.json
+sat_token.json
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+cache/
+logs/
+json/
+*.aux.xml
+
+# Backups
+*.bkp
+*.bak
+
+# Arquivos de preview e limpeza local
+preview_sentinel.png
+exclui.sh
+
+teste.txt
